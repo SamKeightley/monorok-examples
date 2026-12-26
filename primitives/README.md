@@ -1,6 +1,6 @@
 # Monorok Industry-First Primitive Examples (`v0.21.0`)
 
-**65 standalone, zero-`unsafe` walkable Rust examples** — one for every Industry-First Primitive shipped in **[Monorok Engine v0.21.0](https://github.com/SamKeightley/Monorok)**.
+**65 standalone, zero-`unsafe` walkable Rust examples** — one for every Industry-First Primitive shipped in **[Monorok Engine v0.21.0](https://github.com/SamKeightley/monorok)**.
 
 Every example uses `#![forbid(unsafe_code)]`, depends solely on `monorok`, and supports two execution modes out of the box:
 

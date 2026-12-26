@@ -1,8 +1,8 @@
 # Monorok Examples & Showcases
 
-Official standalone GPU showcases and **65 first-principles primitive demos** for [**Monorok Engine**](https://github.com/SamKeightley/Monorok) (`v0.21.0`), consolidated into a single zero-external-dependency Safe Rust Cargo workspace.
+Official standalone GPU showcases and **65 first-principles primitive demos** for [**Monorok Engine**](https://github.com/SamKeightley/monorok) (`v0.21.0`), consolidated into a single zero-external-dependency Safe Rust Cargo workspace.
 
-**Engine Repository:** [github.com/SamKeightley/Monorok](https://github.com/SamKeightley/Monorok) · **Developer Portal:** [samkeightley.github.io/Monorok](https://samkeightley.github.io/Monorok/)
+**Engine Repository:** [github.com/SamKeightley/monorok](https://github.com/SamKeightley/monorok) · **Developer Portal:** [samkeightley.github.io/monorok](https://samkeightley.github.io/monorok/)
 
 ---
 
@@ -43,4 +43,4 @@ See [`primitives/README.md`](./primitives/README.md) for the complete catalog of
 
 ## License
 
-Dual-licensed under **MIT OR Apache-2.0**, matching [Monorok Engine](https://github.com/SamKeightley/Monorok).
+Dual-licensed under **MIT OR Apache-2.0**, matching [Monorok Engine](https://github.com/SamKeightley/monorok).

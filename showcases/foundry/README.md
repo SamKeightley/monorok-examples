@@ -1,6 +1,6 @@
 # Monorok Showcase — Brutalist Foundry PBR, `EntropySHARC` Furnace & GPU Sparks
 
-Standalone SI material-physics and blackbody furnace showcase built on **[Monorok Engine `v0.21.0`](https://github.com/SamKeightley/Monorok)** (`#![forbid(unsafe_code)]`, zero external Rust crate dependencies).
+Standalone SI material-physics and blackbody furnace showcase built on **[Monorok Engine `v0.21.0`](https://github.com/SamKeightley/monorok)** (`#![forbid(unsafe_code)]`, zero external Rust crate dependencies).
 
 ![Rendered live in Monorok v0.21.0](docs/preview.png)
 

@@ -1,6 +1,6 @@
 # Monorok Showcase — Meshlet Basalt Column Canyon & Virtual Shadow Maps
 
-Standalone outdoor terrain, foliage, and 4-cascade `VSM` showcase built on **[Monorok Engine `v0.21.0`](https://github.com/SamKeightley/Monorok)** (`#![forbid(unsafe_code)]`, zero external Rust crate dependencies).
+Standalone outdoor terrain, foliage, and 4-cascade `VSM` showcase built on **[Monorok Engine `v0.21.0`](https://github.com/SamKeightley/monorok)** (`#![forbid(unsafe_code)]`, zero external Rust crate dependencies).
 
 ![Rendered live in Monorok v0.21.0](docs/preview.png)
 
