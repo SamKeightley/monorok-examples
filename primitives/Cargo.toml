@@ -1,0 +1,272 @@
+[package]
+name = "monorok-primitive-examples"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "65 standalone walkable Safe Rust examples — one for every First-Principles Primitive in Monorok Engine v0.21.0."
+
+[dependencies]
+monorok.workspace = true
+monorok-explorer.workspace = true
+
+[[example]]
+name = "prim_01_multiverse_engine"
+path = "examples/prim_01_multiverse_engine.rs"
+
+[[example]]
+name = "prim_02_holographic_flight_recorder"
+path = "examples/prim_02_holographic_flight_recorder.rs"
+
+[[example]]
+name = "prim_03_temporal_hot_reload"
+path = "examples/prim_03_temporal_hot_reload.rs"
+
+[[example]]
+name = "prim_04_inverse_timeline_solver"
+path = "examples/prim_04_inverse_timeline_solver.rs"
+
+[[example]]
+name = "prim_05_counterfactual_minimizer"
+path = "examples/prim_05_counterfactual_minimizer.rs"
+
+[[example]]
+name = "prim_06_invariant_swarm_prover"
+path = "examples/prim_06_invariant_swarm_prover.rs"
+
+[[example]]
+name = "prim_07_transactional_tick_sandbox"
+path = "examples/prim_07_transactional_tick_sandbox.rs"
+
+[[example]]
+name = "prim_08_physical_substance"
+path = "examples/prim_08_physical_substance.rs"
+
+[[example]]
+name = "prim_09_entropy_sharc_grid"
+path = "examples/prim_09_entropy_sharc_grid.rs"
+
+[[example]]
+name = "prim_10_structural_equilibrium_graph"
+path = "examples/prim_10_structural_equilibrium_graph.rs"
+
+[[example]]
+name = "prim_11_chrono_surface_history"
+path = "examples/prim_11_chrono_surface_history.rs"
+
+[[example]]
+name = "prim_12_sparse_brick_csg"
+path = "examples/prim_12_sparse_brick_csg.rs"
+
+[[example]]
+name = "prim_13_kirchhoff_grid_solver"
+path = "examples/prim_13_kirchhoff_grid_solver.rs"
+
+[[example]]
+name = "prim_14_wave_field_probes"
+path = "examples/prim_14_wave_field_probes.rs"
+
+[[example]]
+name = "prim_15_diegetic_spectrum_field"
+path = "examples/prim_15_diegetic_spectrum_field.rs"
+
+[[example]]
+name = "prim_16_confocal_nlos_scanner"
+path = "examples/prim_16_confocal_nlos_scanner.rs"
+
+[[example]]
+name = "prim_17_causal_wave_bus"
+path = "examples/prim_17_causal_wave_bus.rs"
+
+[[example]]
+name = "prim_18_aeroacoustic_synth"
+path = "examples/prim_18_aeroacoustic_synth.rs"
+
+[[example]]
+name = "prim_19_lithic_wave_network"
+path = "examples/prim_19_lithic_wave_network.rs"
+
+[[example]]
+name = "prim_20_epistemic_belief_world"
+path = "examples/prim_20_epistemic_belief_world.rs"
+
+[[example]]
+name = "prim_21_perceptual_salience_cortex"
+path = "examples/prim_21_perceptual_salience_cortex.rs"
+
+[[example]]
+name = "prim_22_chemosensory_plume_field"
+path = "examples/prim_22_chemosensory_plume_field.rs"
+
+[[example]]
+name = "prim_23_predictive_motor_cortex"
+path = "examples/prim_23_predictive_motor_cortex.rs"
+
+[[example]]
+name = "prim_24_perceptual_lod_scheduler"
+path = "examples/prim_24_perceptual_lod_scheduler.rs"
+
+[[example]]
+name = "prim_25_adversarial_scene_compiler"
+path = "examples/prim_25_adversarial_scene_compiler.rs"
+
+[[example]]
+name = "prim_26_causal_island_rollback"
+path = "examples/prim_26_causal_island_rollback.rs"
+
+[[example]]
+name = "prim_27_isomorphic_compute_field"
+path = "examples/prim_27_isomorphic_compute_field.rs"
+
+[[example]]
+name = "prim_28_precognitive_streamer"
+path = "examples/prim_28_precognitive_streamer.rs"
+
+[[example]]
+name = "prim_29_homomorphic_save_journal"
+path = "examples/prim_29_homomorphic_save_journal.rs"
+
+[[example]]
+name = "prim_30_phase_change_continuum"
+path = "examples/prim_30_phase_change_continuum.rs"
+
+[[example]]
+name = "prim_31_galvanic_corrosion_cell"
+path = "examples/prim_31_galvanic_corrosion_cell.rs"
+
+[[example]]
+name = "prim_32_triboelectric_charge_field"
+path = "examples/prim_32_triboelectric_charge_field.rs"
+
+[[example]]
+name = "prim_33_metric_portal_manifold"
+path = "examples/prim_33_metric_portal_manifold.rs"
+
+[[example]]
+name = "prim_34_causal_lightcone_relativity"
+path = "examples/prim_34_causal_lightcone_relativity.rs"
+
+[[example]]
+name = "prim_35_forensic_causal_graph"
+path = "examples/prim_35_forensic_causal_graph.rs"
+
+[[example]]
+name = "prim_36_memetic_gossip_network"
+path = "examples/prim_36_memetic_gossip_network.rs"
+
+[[example]]
+name = "prim_37_geomorphic_erosion_field"
+path = "examples/prim_37_geomorphic_erosion_field.rs"
+
+[[example]]
+name = "prim_38_phototropic_biome_field"
+path = "examples/prim_38_phototropic_biome_field.rs"
+
+[[example]]
+name = "prim_39_photoelastic_stress_optics"
+path = "examples/prim_39_photoelastic_stress_optics.rs"
+
+[[example]]
+name = "prim_40_chrono_acoustic_echo_tomography"
+path = "examples/prim_40_chrono_acoustic_echo_tomography.rs"
+
+[[example]]
+name = "prim_41_symplectic_contract_synthesizer"
+path = "examples/prim_41_symplectic_contract_synthesizer.rs"
+
+[[example]]
+name = "prim_42_lorentz_eddy_brake_field"
+path = "examples/prim_42_lorentz_eddy_brake_field.rs"
+
+[[example]]
+name = "prim_43_piezo_mechano_electric_coupler"
+path = "examples/prim_43_piezo_mechano_electric_coupler.rs"
+
+[[example]]
+name = "prim_44_bernoulli_cavitation_wake"
+path = "examples/prim_44_bernoulli_cavitation_wake.rs"
+
+[[example]]
+name = "prim_45_mirage_refractive_gradient"
+path = "examples/prim_45_mirage_refractive_gradient.rs"
+
+[[example]]
+name = "prim_46_granular_jamming_vault"
+path = "examples/prim_46_granular_jamming_vault.rs"
+
+[[example]]
+name = "prim_47_phononic_bandgap_metamaterial"
+path = "examples/prim_47_phononic_bandgap_metamaterial.rs"
+
+[[example]]
+name = "prim_48_scotopic_photopigment_retina"
+path = "examples/prim_48_scotopic_photopigment_retina.rs"
+
+[[example]]
+name = "prim_49_pavlovian_threat_conditioner"
+path = "examples/prim_49_pavlovian_threat_conditioner.rs"
+
+[[example]]
+name = "prim_50_theory_of_mind_deception_planner"
+path = "examples/prim_50_theory_of_mind_deception_planner.rs"
+
+[[example]]
+name = "prim_51_turing_morphogenesis_shader"
+path = "examples/prim_51_turing_morphogenesis_shader.rs"
+
+[[example]]
+name = "prim_52_kolmogorov_procedural_seed_oracle"
+path = "examples/prim_52_kolmogorov_procedural_seed_oracle.rs"
+
+[[example]]
+name = "prim_53_ergodic_information_camouflage"
+path = "examples/prim_53_ergodic_information_camouflage.rs"
+
+[[example]]
+name = "prim_54_symplectic_orbital_propagator"
+path = "examples/prim_54_symplectic_orbital_propagator.rs"
+
+[[example]]
+name = "prim_55_nested_inertial_frame_bridge"
+path = "examples/prim_55_nested_inertial_frame_bridge.rs"
+
+[[example]]
+name = "prim_56_rcs_control_allocation_matrix"
+path = "examples/prim_56_rcs_control_allocation_matrix.rs"
+
+[[example]]
+name = "prim_57_choked_blowdown_hull_breach"
+path = "examples/prim_57_choked_blowdown_hull_breach.rs"
+
+[[example]]
+name = "prim_58_stefan_boltzmann_radiator_loop"
+path = "examples/prim_58_stefan_boltzmann_radiator_loop.rs"
+
+[[example]]
+name = "prim_59_cryo_bolometric_space_stealth"
+path = "examples/prim_59_cryo_bolometric_space_stealth.rs"
+
+[[example]]
+name = "prim_60_sutton_graves_aerocapture_sheath"
+path = "examples/prim_60_sutton_graves_aerocapture_sheath.rs"
+
+[[example]]
+name = "prim_61_whipple_hypervelocity_spall"
+path = "examples/prim_61_whipple_hypervelocity_spall.rs"
+
+[[example]]
+name = "prim_62_magnetospheric_radiation_belt"
+path = "examples/prim_62_magnetospheric_radiation_belt.rs"
+
+[[example]]
+name = "prim_63_electrodynamic_tether_gravity_grad"
+path = "examples/prim_63_electrodynamic_tether_gravity_grad.rs"
+
+[[example]]
+name = "prim_64_photon_sail_radiation_pressure"
+path = "examples/prim_64_photon_sail_radiation_pressure.rs"
+
+[[example]]
+name = "prim_65_relativistic_deep_space_comms"
+path = "examples/prim_65_relativistic_deep_space_comms.rs"

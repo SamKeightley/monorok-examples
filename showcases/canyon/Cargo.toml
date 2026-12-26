@@ -1,0 +1,12 @@
+[package]
+name = "monorok-showcase-canyon"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Meshlet Basalt Column Canyon & Virtual Shadow Maps — standalone showcase built on Monorok v0.21.0."
+
+[dependencies]
+monorok.workspace = true
+monorok-explorer.workspace = true

@@ -1,0 +1,12 @@
+[package]
+name = "monorok-showcase-monolith"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Volcanic Basalt Monoliths at Twilight — standalone showcase built on Monorok v0.21.0."
+
+[dependencies]
+monorok.workspace = true
+monorok-explorer.workspace = true

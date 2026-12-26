@@ -1,0 +1,27 @@
+name: Monorok Examples CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check-examples:
+    name: Format & Check All 4 Showcases + 65 Primitives
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Stable Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+
+      - name: Check Rustfmt Formatting
+        run: cargo fmt --all -- --check
+
+      - name: Compile-Check All Showcases & 65 Primitive Examples
+        run: cargo check --workspace --all-targets

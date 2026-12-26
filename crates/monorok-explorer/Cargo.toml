@@ -1,0 +1,11 @@
+[package]
+name = "monorok-explorer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Shared 3D Walk/Free-Fly Explorer, 512x512 PBR procedural material generator, and 3D WASAPI spatial audio rig for Monorok Engine showcases and primitive demos."
+
+[dependencies]
+monorok.workspace = true
