@@ -4,15 +4,18 @@
 
 ## Threat Model & Severity Floor
 
-- **Trust Boundaries:** _List what is untrusted (e.g., public HTTP input, local files, IPC messages, third-party APIs) vs. trusted (e.g., OS kernel, verified internal DB)._
-- **Out of Scope / Attacker Assumptions:** _e.g., Local root compromise or physical hardware access is out of scope._
+- **Trust Boundaries:** Workspace source, the pinned `monorok` git tag `v0.21.0`, and local `--headless` CLI flags are trusted inputs. Window/input events, GPU drivers (Vulkan 1.3 / DX12 Ultimate / Metal 3), and the local filesystem are untrusted.
+- **Out of Scope / Attacker Assumptions:** Local root compromise, physical hardware access, and vulnerabilities inside the pinned Monorok engine itself are out of scope for this examples workspace.
 - **Release Gate:** `0 open Blocker / High findings`, deterministic gates green, convergence delta `= 0`.
 
 ## Attack-Surface & Invariant Coverage Matrix
 
 | Surface / Invariant | Location | Lane | Status | Verified Commit | Notes / Proof |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| _Example: Auth token verification_ | _TBD_ | Security | Pending | — | _Populate as surfaces are built_ |
+| Safe Rust (`#![forbid(unsafe_code)]`) | workspace member crates | Memory Safety | Pending | — | Present on explorer, showcases, and primitive crates; re-check after member changes. |
+| Zero crates.io dependencies beyond pinned `monorok` | [`Cargo.toml`](../Cargo.toml) | Supply Chain | Pending | — | Workspace dependencies are `monorok` `v0.21.0` and local `monorok-explorer`. |
+| Primitive dual contract: interactive + `--headless` | [`primitives/examples/`](../primitives/examples) | Determinism | Pending | — | Headless path is the documented Single Test; CI currently compile-checks rather than running every demo. |
+| Format and compile gate | [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) | CI | Pending | — | CI runs `cargo fmt --all -- --check` and `cargo check --workspace --all-targets` on Windows. |
 
 > Allowed statuses: `Pending` · `Verified (Tool + Test)` · `Verified (Audit + Retraction)` · `Accepted Risk` · `Open Finding`
 
@@ -20,10 +23,10 @@
 
 | ID | Risk Summary | Rationale / Compensating Control | Approved By & Date |
 | :--- | :--- | :--- | :--- |
-| _None yet_ | — | — | — |
+| — | None recorded | — | — |
 
 ## Audit Sign-Off History
 
 | Date | Commit | Scope | Deterministic Gate | Confirmed Blocker/High | Verdict |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `<YYYY-MM-DD>` | `<sha>` | Initial setup | Pending | — | Pending |
+| — | — | No convergent audit recorded yet | — | — | — |

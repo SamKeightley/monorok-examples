@@ -177,11 +177,11 @@
       "source": "templates/core/.github/pull_request_template.md"
     },
     "docs/architecture.md": {
-      "sha256": "",
+      "sha256": "4c6e5a01ba73d12b9567ed1ce4717409091dabe606a9c87bdeada333cc8ffbb6",
       "source": "templates/core/docs/architecture.md"
     },
     "docs/assurance-ledger.md": {
-      "sha256": "",
+      "sha256": "c0fc45b7dfc8d303b199f401fd626087583e82e1e149842a36cf939fb929b004",
       "source": "templates/core/docs/assurance-ledger.md"
     },
     "docs/decisions/0000-template.md": {
